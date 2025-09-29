@@ -1,0 +1,1 @@
+# Titanic EDA script - saved by assistant\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\ndf = pd.read_csv(r'/mnt/data/train.csv')\nprint(df.shape)\nprint(df.isnull().sum())\nplt.figure(figsize=(6,4))\nsns.countplot(data=df, x='Survived')\nplt.show()\n
